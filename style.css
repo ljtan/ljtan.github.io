@@ -16,8 +16,6 @@
   --card-border: #e3ebef;
   --card-shadow: 0 6px 24px rgba(10, 46, 63, 0.08);
   --header-bg: rgba(255, 255, 255, 0.92);
-  --footer-bg: #0a2e3f;
-  --footer-text: #d7e5ee;
   --link: #0b6e99;
   --max-width: 1140px;
   --header-height: 76px;
@@ -35,7 +33,6 @@ html.dark {
   --card-border: #223140;
   --card-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
   --header-bg: rgba(10, 46, 63, 0.92);
-  --footer-bg: #0a0f14;
   --link: #14c4ff;
 }
 
@@ -315,8 +312,8 @@ section { padding: 90px 0; }
 /* ---------- Footer ---------- */
 
 .site-footer {
-  background: var(--footer-bg);
-  color: var(--footer-text);
+  background: var(--bg);
+  color: var(--text);
   text-align: center;
   padding: 28px 20px;
 }
