@@ -270,7 +270,7 @@ section { padding: 90px 0; }
 /* Awards: static grid, five items, second row centered on desktop */
 .awards-grid { justify-content: center; }
 
-.award { text-align: center; padding: 10px 18px; }
+.award { text-align: center; }
 .award h3 { font-size: 20px; font-weight: 600; margin: 0 0 14px; }
 .award p { margin: 0; }
 
