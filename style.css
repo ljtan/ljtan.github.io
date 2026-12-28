@@ -36,6 +36,7 @@ html.dark {
   --card-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
   --header-bg: rgba(10, 46, 63, 0.92);
   --footer-bg: #0a0f14;
+  --footer-text: #d7e5ee;
   --link: #14c4ff;
 }
 
