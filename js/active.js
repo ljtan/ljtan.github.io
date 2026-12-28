@@ -25,36 +25,6 @@
         });
     }
 
-    // :: awards Slides Active Code
-    if ($.fn.owlCarousel) {
-        $(".award-slides").owlCarousel({
-            items: 3,
-            loop: true,
-            center: true,
-            autoplay: true,
-            smartSpeed: 1500,
-            margin: 30,
-            nav: true,
-            navText: ['<i class="fa fa-angle-left"></i>', '<i class="fa fa-angle-right"></i>'],
-            responsive: {
-                0: {
-                    items: 1
-                },
-                992: {
-                    items: 3
-                }
-            }
-        });
-    }
-
-    // :: Awards carousel recalculation on full load.
-    // On wide screens the carousel can measure its stage before the final
-    // layout settles, leaving it shifted until a manual window resize;
-    // refreshing on window load performs that same recalculation automatically.
-    browserWindow.on('load', function() {
-        $(".award-slides").trigger('refresh.owl.carousel');
-    });
-
     // :: Sticky Active Code
     browserWindow.on('scroll', function() {
         if (browserWindow.scrollTop() > 0) {
